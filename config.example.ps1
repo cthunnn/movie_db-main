@@ -1,0 +1,8 @@
+$env:MOVIE_DB_HOST="127.0.0.1"
+$env:MOVIE_DB_PORT="3306"
+$env:MOVIE_DB_USER="root"
+$env:MOVIE_DB_PASSWORD=""
+$env:MOVIE_DB_NAME="movie_industry_db"
+$env:OMDB_API_KEY=""
+$env:TMDB_API_KEY=""
+$env:TMDB_BEARER_TOKEN=""
