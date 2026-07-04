@@ -75,9 +75,3 @@ reports/    分析报告与使用说明
 sql/        建库、种子、查询脚本
 tools/      辅助脚本
 ```
-
-## 说明
-
-- `config.example.ps1` 不包含真实密钥。
-- `config.ps1` 请勿提交私密信息。
-- 公开仓库建议继续保留 `.gitignore` 中的忽略规则。
